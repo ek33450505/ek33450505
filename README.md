@@ -320,4 +320,4 @@ Bash · Python · TypeScript · React 19 · Next.js 16 · Express 5 · SQLite ·
 
 ---
 
-Building in public · [edwardkubiak.com](https://edwardkubiak.com) · [LinkedIn](https://www.linkedin.com/in/edward-kubiak/)
+Building in public · [edwardkubiak.com](https://edwardkubiak.com)
