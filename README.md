@@ -2,7 +2,7 @@
 
 > **Full Stack Software Engineer · Agent Systems & Developer Tooling**
 
-[edwardkubiak.com](https://edwardkubiak.com) · [LinkedIn](https://www.linkedin.com/in/edward-kubiak/)
+[edwardkubiak.com](https://edwardkubiak.com)
 
 Full-stack engineer. I build data products, and the agent architecture that ships them.
 
